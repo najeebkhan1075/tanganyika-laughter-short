@@ -1,0 +1,4 @@
+# Tanganyika Laughter Epidemic short
+Queue 5 #27 cartoon 3D short: Tanganyika Laughter Epidemic (1962) — Kashasha girls' school, 95 of 159 affected, school closed March, symptoms travelled to villages, reopening brought 57 more, about 1,000 affected (estimates vary), 14 schools shut, doctors found neither infection nor poison, mass psychogenic illness explanation, faded after about 18 months. Respectful: involuntary distress, not joyful.
+Composition TanganyikaShort, 2011 frames, 30 fps, 2K 1440x2560 final.
+Workflow: ~/workspace/tanganyika-laughter-workflow-render.yml (add via GitHub web UI, trigger, watchman). 20 chunks, env-mode CHUNK_START/CHUNK_END/SCALE=1.3333, %05d.jpeg stitch, -framerate 30 before -i, no -shortest. GitHub is the render platform. Repo najeebkhan1075/tanganyika-laughter-short (no workflow files in repo push).

@@ -1,0 +1,81 @@
+{
+ "duration_s": 67.031,
+ "flash": [
+  144,
+  148
+ ],
+ "fps": 30,
+ "note": "1 hook schoolyard, 2 Kashasha lake, 3 classroom spread, 4 attacks clock, 5 teachers close, 6 luckily/unluckily village, 7 reopen 57 close, 8 another school thousand, 9 doctors neither, 10 yawn dial, 11 ripple MPI, 12 independence books, 13 faded pages golden, 14 calm kettle golden",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 144
+  },
+  {
+   "id": 2,
+   "a": 144,
+   "b": 326
+  },
+  {
+   "id": 3,
+   "a": 326,
+   "b": 492
+  },
+  {
+   "id": 4,
+   "a": 492,
+   "b": 669
+  },
+  {
+   "id": 5,
+   "a": 669,
+   "b": 780
+  },
+  {
+   "id": 6,
+   "a": 780,
+   "b": 914
+  },
+  {
+   "id": 7,
+   "a": 914,
+   "b": 1073
+  },
+  {
+   "id": 8,
+   "a": 1073,
+   "b": 1240
+  },
+  {
+   "id": 9,
+   "a": 1240,
+   "b": 1335
+  },
+  {
+   "id": 10,
+   "a": 1335,
+   "b": 1459
+  },
+  {
+   "id": 11,
+   "a": 1459,
+   "b": 1641
+  },
+  {
+   "id": 12,
+   "a": 1641,
+   "b": 1763
+  },
+  {
+   "id": 13,
+   "a": 1763,
+   "b": 1877
+  },
+  {
+   "id": 14,
+   "a": 1877,
+   "b": 2011
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "full_duration": 67.030833,
+ "sentence_sum_raw": 75.133707,
+ "scale": 0.8921539436354444,
+ "sentences": [
+  {
+   "sentence": "In nineteen sixty-two, laughter closed fourteen schools in Tanganyika, and nobody had told a joke.",
+   "start": 0.0,
+   "end": 4.8,
+   "duration": 4.8,
+   "words": 15
+  },
+  {
+   "sentence": "On the thirtieth of January, at a girls' school in Kashasha, near Lake Victoria, three pupils began laughing and crying uncontrollably.",
+   "start": 4.8,
+   "end": 10.868,
+   "duration": 6.068,
+   "words": 21
+  },
+  {
+   "sentence": "It spread through dormitories and classrooms.",
+   "start": 10.868,
+   "end": 13.262,
+   "duration": 2.394,
+   "words": 6
+  },
+  {
+   "sentence": "Soon, ninety-five of one hundred and fifty-nine girls were affected.",
+   "start": 13.262,
+   "end": 16.396,
+   "duration": 3.134,
+   "words": 10
+  },
+  {
+   "sentence": "Attacks lasted minutes or hours, sometimes returning for days, with pain, fainting, and fear.",
+   "start": 16.396,
+   "end": 20.852,
+   "duration": 4.456,
+   "words": 14
+  },
+  {
+   "sentence": "This was not fun.",
+   "start": 20.852,
+   "end": 22.295,
+   "duration": 1.442,
+   "words": 4
+  },
+  {
+   "sentence": "Teachers stayed well, but lessons became impossible, so the school closed in March.",
+   "start": 22.295,
+   "end": 25.984,
+   "duration": 3.689,
+   "words": 13
+  },
+  {
+   "sentence": "Luckily, sending pupils home should have ended it.",
+   "start": 25.984,
+   "end": 28.246,
+   "duration": 2.262,
+   "words": 8
+  },
+  {
+   "sentence": "Unluckily, the symptoms travelled home with them.",
+   "start": 28.246,
+   "end": 30.481,
+   "duration": 2.235,
+   "words": 7
+  },
+  {
+   "sentence": "Nearby villages reported hundreds of cases.",
+   "start": 30.481,
+   "end": 32.532,
+   "duration": 2.05,
+   "words": 6
+  },
+  {
+   "sentence": "Reopening in May brought fifty-seven more, and Kashasha closed again.",
+   "start": 32.532,
+   "end": 35.772,
+   "duration": 3.24,
+   "words": 10
+  },
+  {
+   "sentence": "By June, another girls' school had forty-eight cases.",
+   "start": 35.772,
+   "end": 38.562,
+   "duration": 2.791,
+   "words": 8
+  },
+  {
+   "sentence": "About one thousand people were affected, though estimates vary.",
+   "start": 38.562,
+   "end": 41.326,
+   "duration": 2.764,
+   "words": 9
+  },
+  {
+   "sentence": "Doctors searched for infection or poison, and found neither.",
+   "start": 41.326,
+   "end": 44.513,
+   "duration": 3.187,
+   "words": 9
+  },
+  {
+   "sentence": "Think of a yawn crossing a classroom, except stress had turned the volume painfully high.",
+   "start": 44.513,
+   "end": 48.626,
+   "duration": 4.112,
+   "words": 15
+  },
+  {
+   "sentence": "Researchers call it mass psychogenic illness: real symptoms, spread by seeing, hearing, and shared anxiety, not a germ.",
+   "start": 48.626,
+   "end": 54.694,
+   "duration": 6.068,
+   "words": 18
+  },
+  {
+   "sentence": "Tanganyika had just become independent, and pupils may have faced intense new expectations.",
+   "start": 54.694,
+   "end": 58.753,
+   "duration": 4.059,
+   "words": 13
+  },
+  {
+   "sentence": "It faded after about eighteen months, leaving fourteen schools shut along the way.",
+   "start": 58.753,
+   "end": 62.575,
+   "duration": 3.822,
+   "words": 13
+  },
+  {
+   "sentence": "So the strangest epidemic had no joke and no germ, just pressure looking for a way out.",
+   "start": 62.575,
+   "end": 67.031,
+   "duration": 4.456,
+   "words": 17
+  }
+ ]
+}
